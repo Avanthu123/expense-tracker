@@ -9,8 +9,10 @@ A simple expense tracker, built with python, and PyQt6 for GUI.
 - Setting budget limits for tracking expenses accordingly
 
 ### Install
-```git clone https://github.com/Avanthu123/expense-tracker.git
-cd expense-tracker```
+```
+git clone https://github.com/Avanthu123/expense-tracker.git
+cd expense-tracker
+```
 
 ### Install dependencies
 `pip install PyQt6 pandas matplotlib`
