@@ -1,0 +1,58 @@
+[
+    {
+        "date": "2026-04-23",
+        "category": "Movie",
+        "amount": 180,
+        "notes": "Day out",
+        "id": 2
+    },
+    {
+        "date": "2026-04-22",
+        "category": "Food",
+        "amount": 250,
+        "notes": "Lunch",
+        "id": 3
+    },
+    {
+        "date": "2026-04-23",
+        "category": "Groceries",
+        "amount": 300,
+        "notes": "veggies",
+        "id": 4
+    },
+    {
+        "date": "2026-04-16",
+        "category": "Transport",
+        "amount": 20.0,
+        "notes": "auto",
+        "id": 5
+    },
+    {
+        "date": "2026-04-16",
+        "category": "Medicine",
+        "amount": 200.0,
+        "notes": "cough syrup",
+        "id": 6
+    },
+    {
+        "date": "2026-03-26",
+        "category": "Groceries",
+        "amount": 600.0,
+        "notes": "fruits, juice",
+        "id": 7
+    },
+    {
+        "date": "2026-04-23",
+        "category": "Food",
+        "amount": 100.0,
+        "notes": "burger",
+        "id": 8
+    },
+    {
+        "date": "2026-03-18",
+        "category": "Entertainment",
+        "amount": 750.0,
+        "notes": "moviee",
+        "id": 9
+    }
+]

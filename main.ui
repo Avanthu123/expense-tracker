@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1020</width>
+    <height>824</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(190, 190, 255);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_4">
+    <property name="topMargin">
+     <number>20</number>
+    </property>
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="styleSheet">
+       <string notr="true">QTabWidget::pane {
+    border: none;
+}
+
+QTabBar::tab {
+    background: rgb(157, 156, 187);
+    padding: 10px 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-right: 4px;
+    font: 16pt &quot;Futura&quot;;
+}
+
+QTabBar::tab:selected {
+    background: rgb(253, 207, 203);
+    color: black;
+}</string>
+      </property>
+      <property name="currentIndex">
+       <number>1</number>
+      </property>
+      <widget class="QWidget" name="trackerTab">
+       <attribute name="title">
+        <string>HOME</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <layout class="QGridLayout" name="gridLayout" rowstretch="0,0">
+          <property name="sizeConstraint">
+           <enum>QLayout::SetDefaultConstraint</enum>
+          </property>
+          <property name="leftMargin">
+           <number>20</number>
+          </property>
+          <property name="topMargin">
+           <number>20</number>
+          </property>
+          <property name="rightMargin">
+           <number>20</number>
+          </property>
+          <property name="bottomMargin">
+           <number>20</number>
+          </property>
+          <property name="spacing">
+           <number>30</number>
+          </property>
+          <item row="1" column="2">
+           <widget class="QLabel" name="label_4">
+            <property name="styleSheet">
+             <string notr="true">color: rgb(0, 0, 51);
+
+font: bold 25pt &quot;Futura&quot;;</string>
+            </property>
+            <property name="text">
+             <string>NOTES</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QLineEdit" name="notesInput">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QLineEdit{
+background-color: #ffffff;
+border: 1px solid #d6cfff;
+border-radius: 3px;
+padding: 3px;
+color: #3a2e5c;
+font: 24pt &quot;Helvetica Nueue&quot;;
+}
+QLineEdit:focus{
+border: 2px solid #b8a9ff;
+}
+</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label">
+            <property name="styleSheet">
+             <string notr="true">color: rgb(0, 0, 51);
+
+font: bold 25pt &quot;Futura&quot;;</string>
+            </property>
+            <property name="text">
+             <string>DATE</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QLabel" name="label_3">
+            <property name="styleSheet">
+             <string notr="true">color: rgb(0, 0, 51);
+
+font: bold 25pt &quot;Futura&quot;;</string>
+            </property>
+            <property name="text">
+             <string>AMOUNT</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="styleSheet">
+             <string notr="true">color: rgb(0, 0, 51);
+
+font: bold 25pt &quot;Futura&quot;;</string>
+            </property>
+            <property name="text">
+             <string>CATEGORY</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QLineEdit" name="amountInput">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QLineEdit{
+background-color: #ffffff;
+border: 1px solid #d6cfff;
+border-radius: 3px;
+padding: 3px;
+color: #3a2e5c;
+font: 24pt &quot;Helvetica Nueue&quot;;
+}
+QLineEdit:focus{
+border: 2px solid #b8a9ff;
+}
+</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="categoryBox">
+            <property name="styleSheet">
+             <string notr="true">QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 3px;
+    padding: 3px;
+    color: #3a2e5c;
+    font: 24pt &quot;Helvetica Nueue&quot;;
+}
+
+QComboBox:focus {
+    border: 2px solid #b8a9ff;
+}
+</string>
+            </property>
+            <property name="placeholderText">
+             <string/>
+            </property>
+            <item>
+             <property name="text">
+              <string>Food</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Entertainement</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Groceries</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Transport</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Medicine</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Others</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QDateEdit" name="dateEdit">
+            <property name="styleSheet">
+             <string notr="true">QDateEdit {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 3px;
+    padding: 3px;
+    color: #3a2e5c;
+    font: 24pt &quot;Helvetica Nueue&quot;;
+}
+
+QDateEdit:focus {
+    border: 2px solid #b8a9ff;
+}</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <property name="leftMargin">
+           <number>20</number>
+          </property>
+          <property name="topMargin">
+           <number>20</number>
+          </property>
+          <property name="rightMargin">
+           <number>20</number>
+          </property>
+          <property name="bottomMargin">
+           <number>20</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="submitButton">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+              <horstretch>10</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>120</width>
+              <height>40</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QPushButton {
+    background-color: rgb(227, 177, 155);
+    border-radius: 10px;
+    padding: 8px;
+    color: #2d2452;
+    font: bold 20pt &quot;Futura&quot;;
+    border: 2px solid gb(177, 143, 130);
+
+}
+
+QPushButton:hover {
+    background-color: #c3b8ff;
+}
+
+QPushButton:pressed {
+    background-color: #b2a3ff;
+}</string>
+            </property>
+            <property name="text">
+             <string>SUBMIT</string>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="highestSpend">
+          <property name="styleSheet">
+           <string notr="true">color: rgb(0, 0, 51);
+
+font:  24pt &quot;Helvetica Nueue&quot;;</string>
+          </property>
+          <property name="text">
+           <string>TextLabel</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_3">
+          <property name="leftMargin">
+           <number>10</number>
+          </property>
+          <property name="topMargin">
+           <number>10</number>
+          </property>
+          <property name="rightMargin">
+           <number>10</number>
+          </property>
+          <property name="bottomMargin">
+           <number>10</number>
+          </property>
+          <item>
+           <widget class="QComboBox" name="filterMonthBox">
+            <property name="styleSheet">
+             <string notr="true">QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 3px;
+    padding: 3px;
+    color: #3a2e5c;
+    font: 24pt &quot;Helvetica Nueue&quot;;
+}
+
+QComboBox:focus {
+    border: 2px solid #b8a9ff;
+}</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>All months</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Jan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Feb</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Mar</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Apr</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>May</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Jun</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Jul</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Aug</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Sep</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Oct</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Nov</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Dec</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="filterBox">
+            <property name="styleSheet">
+             <string notr="true">QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 3px;
+    padding: 3px;
+    color: #3a2e5c;
+    font: 24pt &quot;Helvetica Nueue&quot;;
+}
+
+QComboBox:focus {
+    border: 2px solid #b8a9ff;
+}</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>All categories</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Food</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Entertainment</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Groceries</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Transport</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Medicine</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Others</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="expenseTable">
+          <property name="autoFillBackground">
+           <bool>false</bool>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QTableWidget {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 12px;
+    gridline-color: #ece8ff;
+    font: 16pt &quot;Helvetica Nueue&quot;;
+    color: #3a2e5c;
+}
+
+QHeaderView::section {
+    background-color: #e6e0ff;
+    border: 1px solid black;
+    padding: 8px;
+    font: bold 16pt &quot;Futura&quot;;
+    color: #2d2452;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QTableWidget::item:hover {
+    background-color: #f2efff;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Sunken</enum>
+          </property>
+          <property name="columnCount">
+           <number>6</number>
+          </property>
+          <column>
+           <property name="text">
+            <string>ID</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Date</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Category</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Amount</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Notes</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Actions</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="insightsTab">
+       <attribute name="title">
+        <string>INSIGHTS</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+         <widget class="QComboBox" name="filterMonthBox2">
+          <property name="styleSheet">
+           <string notr="true">QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #d6cfff;
+    border-radius: 3px;
+    padding: 3px;
+    color: #3a2e5c;
+    font: 24pt &quot;Helvetica Nueue&quot;;
+}
+
+QComboBox:focus {
+    border: 2px solid #b8a9ff;
+}</string>
+          </property>
+          <item>
+           <property name="text">
+            <string>All months</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Jan</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Feb</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Mar</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Apr</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>May</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Jun</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Jul</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Aug</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Sep</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Oct</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Nov</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Dec</string>
+           </property>
+          </item>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1020</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
